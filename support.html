@@ -36,13 +36,29 @@
     nav a, .switch { font-weight:600; }
     a { overflow-wrap:anywhere; }
     @media(max-width:34rem) { table { font-size:.86rem; } th,td { padding:.45rem .22rem; } }
+    nav { gap:.25rem; padding:.6rem 0; justify-content:center; }
+    nav a { border-radius:1.5rem; padding:.5rem .75rem; text-decoration:none; font-size:.94rem; }
+    nav a:hover,nav a:focus-visible { text-decoration:underline; }
+    nav a[aria-current] { color:white; background:#4142b7; }
+    section[hidden] + section { margin-top:0; padding-top:0; border-top:0; }
+    body { padding-top:.35rem; }
+    @media(max-width:40rem) {
+      nav { display:grid; grid-template-columns:repeat(3,1fr); text-align:center; }
+      nav a { padding:.45rem .1rem; }
+      html { scroll-padding-top:7rem; }
+    }
+    @media(max-height:28rem), print { nav { position:static; } }
+    @media print { nav, .switch { display:none; } }
   </style>
 </head>
 <body>
-  <nav aria-label="Languages / Diller / Sprachen">
-    <a href="#english" hreflang="en">English</a>
-    <a href="#turkce" hreflang="tr" lang="tr">Türkçe</a>
-    <a href="#deutsch" hreflang="de" lang="de">Deutsch</a>
+  <nav aria-label="Language">
+    <a href="#english" hreflang="en" lang="en" data-label="Language">English</a>
+    <a href="#turkce" hreflang="tr" lang="tr" data-label="Dil">Türkçe</a>
+    <a href="#deutsch" hreflang="de" lang="de" data-label="Sprache">Deutsch</a>
+    <a href="#espanol" hreflang="es" lang="es" data-label="Idioma">Español</a>
+    <a href="#francais" hreflang="fr" lang="fr" data-label="Langue">Français</a>
+    <a href="#italiano" hreflang="it" lang="it" data-label="Lingua">Italiano</a>
   </nav>
 
   <main>
@@ -91,6 +107,83 @@
       <h2>Datenschutz und Werbung</h2>
       <p>Deaktiviere in den App-Einstellungen „Nutzungsstatistiken teilen“ und tippe auf „Aktualisieren“. Die separaten Datenschutzoptionen für Werbung erscheinen dort, wenn erforderlich. Für Datenschutzanfragen nutze die E-Mail-Adresse oben.</p>
     </section>
+
+    <section id="espanol" lang="es" aria-labelledby="title-es">
+      <h1 id="title-es">Soporte de DrumVoice</h1>
+      <p>¿Necesitas ayuda con DrumVoice en el iPhone? Escríbeme a <strong><a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a></strong>.</p>
+      <p class="switch"><a href="./#espanol">Política de privacidad →</a></p>
+      <h2>Qué incluir</h2>
+      <p>Indica el modelo de iPhone, las versiones de iOS y DrumVoice, los pasos y el error exacto. No envíes grabaciones, contraseñas, datos de pago ni datos personales de terceros.</p>
+      <h2>Grabación e importación</h2>
+      <p>Necesitas iOS 18 o posterior. Comprueba Ajustes → Privacidad y seguridad → Micrófono. Graba entre 3 y 30 segundos de voz. Si importas un archivo, selecciona un fragmento de 3 a 30 segundos y un estilo e inicia la conversión.</p>
+      <h2>Guardar y compartir</h2>
+      <p>Guarda tu trabajo en Mis grabaciones antes de cerrar la app. Si falla la exportación, comprueba el espacio libre e intenta guardar en Archivos. Las copias exportadas permanecen en su destino aunque borres la grabación en DrumVoice.</p>
+      <h2>Restaurar Pro</h2>
+      <p>Usa la cuenta de Apple con la que compraste Pro. Pulsa «Restaurar compras» en la oferta Pro. Si falla, comprueba tu conexión y envíame el texto del error. Nunca envíes tu contraseña.</p>
+      <h2>Privacidad y anuncios</h2>
+      <p>Desactiva «Compartir estadísticas de uso» en los ajustes de la app y pulsa «Actualizar». Las opciones de privacidad publicitaria son independientes y aparecen allí cuando corresponda. Para solicitudes sobre tus datos, usa el correo de arriba.</p>
+    </section>
+
+    <section id="francais" lang="fr" aria-labelledby="title-fr">
+      <h1 id="title-fr">Assistance DrumVoice</h1>
+      <p>Besoin d’aide avec DrumVoice sur iPhone ? Écrivez-moi à <strong><a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a></strong>.</p>
+      <p class="switch"><a href="./#francais">Politique de confidentialité →</a></p>
+      <h2>Informations utiles</h2>
+      <p>Indiquez le modèle d’iPhone, les versions d’iOS et de DrumVoice, les étapes suivies et le message d’erreur exact. Évitez les enregistrements, mots de passe, données de paiement et informations personnelles de tiers.</p>
+      <h2>Enregistrer ou importer</h2>
+      <p>DrumVoice nécessite iOS 18 ou une version ultérieure. Vérifiez Réglages → Confidentialité et sécurité → Microphone. Enregistrez 3 à 30 secondes de voix. Pour un import, choisissez un extrait de 3 à 30 secondes et un style, puis lancez la conversion.</p>
+      <h2>Sauvegarder et partager</h2>
+      <p>Sauvegardez vos créations dans Mes enregistrements avant de fermer l’app. Si l’exportation échoue, vérifiez l’espace disponible et essayez de sauvegarder dans Fichiers. Les copies exportées restent à destination après suppression dans DrumVoice.</p>
+      <h2>Restaurer Pro</h2>
+      <p>Utilisez le compte Apple ayant servi à acheter Pro. Sur l’écran de l’offre Pro, touchez « Restaurer les achats ». En cas d’échec, vérifiez votre connexion et envoyez-moi le texte de l’erreur. Ne communiquez jamais votre mot de passe.</p>
+      <h2>Confidentialité et publicités</h2>
+      <p>Désactivez « Partager les statistiques d’utilisation » dans les réglages de l’app et touchez « Mettre à jour ». Les choix publicitaires distincts y figurent lorsque nécessaire. Pour toute demande concernant vos données, utilisez l’adresse ci-dessus.</p>
+    </section>
+
+    <section id="italiano" lang="it" aria-labelledby="title-it">
+      <h1 id="title-it">Assistenza DrumVoice</h1>
+      <p>Ti serve aiuto con DrumVoice su iPhone? Scrivimi a <strong><a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a></strong>.</p>
+      <p class="switch"><a href="./#italiano">Informativa sulla privacy →</a></p>
+      <h2>Cosa indicare</h2>
+      <p>Indica modello di iPhone, versioni di iOS e DrumVoice, passaggi eseguiti e messaggio di errore esatto. Evita registrazioni, password, dati di pagamento e dati personali di altre persone.</p>
+      <h2>Registrazione e importazione</h2>
+      <p>Serve iOS 18 o successivo. Controlla Impostazioni → Privacy e sicurezza → Microfono. Registra da 3 a 30 secondi di voce. Se importi un file, scegli un segmento di 3–30 secondi e uno stile, poi avvia la conversione.</p>
+      <h2>Salvataggio e condivisione</h2>
+      <p>Salva il lavoro in Le mie registrazioni prima di chiudere l’app. Se l’esportazione fallisce, verifica lo spazio libero e prova a salvare in File. Le copie esportate restano a destinazione anche dopo l’eliminazione in DrumVoice.</p>
+      <h2>Ripristinare Pro</h2>
+      <p>Usa l’Apple Account con cui hai acquistato Pro. Tocca «Ripristina acquisti» nella schermata dell’offerta Pro. Se non funziona, verifica la connessione e inviami il testo dell’errore. Non inviare mai la password.</p>
+      <h2>Privacy e annunci</h2>
+      <p>Disattiva «Condividi le statistiche di utilizzo» nelle impostazioni dell’app e tocca «Aggiorna». Le opzioni pubblicitarie sono separate e appaiono lì quando necessario. Per le richieste sui dati usa l’email sopra.</p>
+    </section>
   </main>
+  <script>
+    const sections = [...document.querySelectorAll('main > section')];
+    const menu = document.querySelector('nav');
+    const links = [...menu.querySelectorAll('a')];
+
+    function selectLanguage() {
+      const requested = location.hash.slice(1).toLowerCase();
+      const preferences = navigator.languages?.length ? navigator.languages : [navigator.language];
+      const selected = sections.find(s => s.id === requested || s.lang === requested)
+        || preferences.map(tag => sections.find(s => s.lang === tag.toLowerCase().split('-')[0])).find(Boolean)
+        || sections[0];
+
+      document.documentElement.lang = selected.lang;
+      document.title = selected.querySelector('h1').textContent;
+      for (const section of sections) section.hidden = section !== selected;
+      for (const link of links) {
+        if (link.hreflang === selected.lang) {
+          link.setAttribute('aria-current', 'true');
+          menu.setAttribute('aria-label', link.dataset.label);
+        } else link.removeAttribute('aria-current');
+      }
+    }
+
+    selectLanguage();
+    window.addEventListener('hashchange', () => {
+      selectLanguage();
+      window.scrollTo(0, 0);
+    });
+  </script>
 </body>
 </html>
