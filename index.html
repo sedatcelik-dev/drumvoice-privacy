@@ -3,364 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <title>DrumVoice Privacy Policy · Gizlilik Politikası · Datenschutzerklärung</title>
-  <style>
-    body {
-      max-width: 46rem;
-      margin: 0 auto;
-      padding: 2rem 1.25rem 4rem;
-      font: 1rem/1.65 system-ui, sans-serif;
-    }
-    h1, h2 { line-height: 1.2; }
-    h2 { margin-top: 2rem; }
-    html { color-scheme: light dark; scroll-padding-top: 5rem; }
-    body { overflow-wrap: anywhere; }
-    nav { position: sticky; top: 0; background: Canvas; padding: 1rem 0; display: flex; flex-wrap: wrap; gap: .45rem 1rem; border-bottom: 1px solid #83889488; }
-    a { color: #4142b7; text-underline-offset: .18em; }
-    @media (prefers-color-scheme: dark) { a { color: #bbbaff; } }
-    h1 { font-size: clamp(1.7rem, 5vw, 2.45rem); letter-spacing: -.025em; }
-    h2 { font-size: 1.28rem; }
-    section > p:first-of-type { font-size: .92rem; }
-    footer { border-top: 1px solid #83889488; margin-top: 2rem; padding-top: 1rem; }
-    section + section {
-      margin-top: 3rem;
-      padding-top: 2rem;
-      border-top: 1px solid currentColor;
-    }
-    table { width:100%; border-collapse:collapse; font-size:.94rem; }
-    th,td { text-align:left; padding:.6rem .45rem; border-bottom:1px solid #83889466; vertical-align:top; }
-    thead,aside { background:#8086d218; }
-    aside { padding:.1rem 1rem; border-inline-start:4px solid #8585d9; margin:1.75rem 0; }
-    aside h2 { margin-top:1rem; }
-    nav a, .switch { font-weight:600; }
-    a { overflow-wrap:anywhere; }
-    @media(max-width:34rem) { table { font-size:.86rem; } th,td { padding:.45rem .22rem; } }
-    nav { gap:.25rem; padding:.6rem 0; justify-content:center; }
-    nav a { border-radius:1.5rem; padding:.5rem .75rem; text-decoration:none; font-size:.94rem; }
-    nav a:hover,nav a:focus-visible { text-decoration:underline; }
-    nav a[aria-current] { color:white; background:#4142b7; }
-    section[hidden] + section { margin-top:0; padding-top:0; border-top:0; }
-    body { padding-top:.35rem; }
-    @media(max-width:40rem) {
-      nav { display:grid; grid-template-columns:repeat(3,1fr); text-align:center; }
-      nav a { padding:.45rem .1rem; }
-      html { scroll-padding-top:7rem; }
-    }
-    @media(max-height:28rem), print { nav { position:static; } }
-    @media print { nav, .switch { display:none; } }
-  </style>
+  <meta name="theme-color" content="#100e1a">
+  <meta name="description" content="Turn speech into drum tracks on your iPhone. Hear five styles, shape your mix and share it with DrumVoice.">
+  <title>DrumVoice — Your voice. Your beat.</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="languages.js"></script>
+  <script defer src="site.js"></script>
 </head>
 <body>
-  <nav aria-label="Language">
-    <a href="#english" hreflang="en" lang="en" data-label="Language">English</a>
-    <a href="#turkce" hreflang="tr" lang="tr" data-label="Dil">Türkçe</a>
-    <a href="#deutsch" hreflang="de" lang="de" data-label="Sprache">Deutsch</a>
-    <a href="#espanol" hreflang="es" lang="es" data-label="Idioma">Español</a>
-    <a href="#francais" hreflang="fr" lang="fr" data-label="Langue">Français</a>
-    <a href="#italiano" hreflang="it" lang="it" data-label="Lingua">Italiano</a>
+<header>
+  <a class="brand" href="./"><img src="icon.png" alt="" width="42" height="42">DrumVoice</a>
+  <nav>
+    <a href="#demo" data-t="29">Listen</a>
+    <a href="#steps" data-t="3">How it works</a>
+    <a href="privacy.html" data-t="4">Privacy</a>
+    <a href="support.html" data-t="5">Support</a>
   </nav>
-
-  <main>
-    <section id="english" lang="en" aria-labelledby="title-en">
-      <h1 id="title-en">DrumVoice Privacy Policy</h1>
-      <p>Last updated <time datetime="2026-12-15">15 December 2026</time></p>
-      <p>I’m Sedat Celik, an independent developer based in Germany and the controller for the processing described here. You can reach me at <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      <p class="switch"><a href="support.html#english">Support →</a></p>
-      <table><thead><tr><th scope="col">Data</th><th scope="col">Who handles it?</th><th scope="col">When?</th></tr></thead><tbody>
-<tr><td>Voice, imports and mixes</td><td>Your device</td><td>Recording, editing and playback</td></tr>
-<tr><td>Exported files</td><td>Destination you choose</td><td>Saving or sharing</td></tr>
-<tr><td>Usage and purchase events</td><td>Google Analytics for Firebase</td><td>If you opt in</td></tr>
-<tr><td>Ad choices and interactions</td><td>Google UMP and AdMob</td><td>Consent checks and requested ads</td></tr>
-<tr><td>Pro transactions</td><td>Apple and the app</td><td>Payment and entitlement checks</td></tr>
-<tr><td>Email and message</td><td>Me via iCloud Mail</td><td>When you contact me</td></tr>
-</tbody></table>
-
-      <h2>Recordings, imports and exports</h2>
-      <p>DrumVoice uses the microphone when you start a recording and you have granted microphone access. You can change this permission in iOS Settings. The app processes recorded and imported audio on your device to make drum tracks, mixes and videos. DrumVoice keeps these files and your recording names on the device and does not send them to its developer, Google or Apple for processing.</p>
-      <p>Saved work stays in My Recordings until you delete it. DrumVoice clears leftover temporary session files when it next opens. When you export or share a file, manage that copy with the service, device or person you sent it to. Your device’s backup settings may affect whether saved app data is included in backups.</p>
-
-      <h2>Settings and rewards on your device</h2>
-      <p>DrumVoice stores your language, appearance, privacy choices, offer group and reward status locally. A manual beat reward pairs a recording identifier with an expiry time for 30 minutes. Expired entries are removed the next time these rewards are checked. The identifier does not contain your voice or recording title. Other preferences and purchase reporting markers may remain until you delete the app and its data.</p>
-
-      <p>The app randomly assigns an offer group and saves it on your device even if you decline analytics. This determines whether you may be offered rewarded ads. Sharing the group with Analytics is optional.</p>
-      <h2>Optional usage analytics</h2>
-      <p>DrumVoice collects usage analytics through Google Analytics for Firebase when you choose to share usage statistics. This helps me understand which features people use, investigate recurring errors and compare offers and purchase outcomes. The data can include an app installation identifier, session and device information, approximate location derived from your network address, interactions such as feature use and sharing outcomes, selected skins and language, error categories, offer group, checkout outcomes and estimated ad revenue. Purchase events can include the transaction identifier, price and currency. Recording contents, transcripts, recording titles and file paths are excluded from analytics.</p>
-      <p>You can stop future analytics collection by turning off usage statistics in App Settings. Previously sent data remains subject to the retention practices below. See <a href="https://firebase.google.com/support/privacy">Google’s Firebase privacy information</a>.</p>
-
-      <h2>Rewarded ads and ad privacy choices</h2>
-      <p>Where rewarded ads are available, DrumVoice uses Google’s User Messaging Platform to check and present applicable ad privacy choices. Google AdMob serves and measures rewarded ads when you request one. Google’s ad and consent services may process IP address, approximate location, device or app identifiers, consent choices, ad interactions, and performance and crash diagnostics. Use Ad privacy options in App Settings to review or change your choices where that control is available. The usage statistics setting applies to Firebase Analytics. Ad privacy choices govern Google’s advertising services separately.</p>
-      <p>See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google’s Mobile Ads data disclosure</a>.</p>
-
-      <h2>Pro purchases and restoration</h2>
-      <p>Apple processes payments through the App Store. DrumVoice reads Apple’s verified transactions to unlock Pro and restore access. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> for how Apple handles purchase data.</p>
-
-      <h2>Why data is processed</h2>
-      <p>Where the GDPR applies, the legal bases are performance of the service you request for app features and Pro access, consent for optional analytics and any ad processing that requires it, and legitimate interests in securing the service and preventing fraud. You can decline analytics and still use the app. If you skip an offered ad, the reward for that action may be unavailable.</p>
-
-      <h2>Service providers and international processing</h2>
-      <p>The app may check Google’s ad consent status at launch, before you choose to watch an ad. Google and Apple may process information outside your country. See <a href="https://policies.google.com/privacy/frameworks">Google’s transfer safeguards</a> and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. The online version of this page is hosted by GitHub Pages. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
-
-      <h2>Retention and privacy requests</h2>
-      <p>DrumVoice’s <a href="https://support.google.com/analytics/answer/7667196?hl=en">Analytics retention settings</a> are 2 months for event data and 14 months for user data. New activity restarts the user-level period. Google processes expired data on a monthly schedule. Most aggregated standard reports are outside these limits.</p>
-      <p>Google retains advertising and consent data according to its purpose, including ad delivery, measurement, fraud prevention and legal obligations. See <a href="https://policies.google.com/technologies/retention">Google’s retention policy</a>. Apple manages App Store transaction records under its own policy.</p>
-      <p>Contact <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a> for questions or requests. Depending on your location, you may request access, correction, deletion, restriction or portability, object to processing or complain to a data protection authority. You may withdraw consent at any time without affecting prior lawful processing. Describe the request without attaching recordings, passwords or payment details. I may need additional information to identify relevant records. Analytics events may be difficult to associate with an email address. Delete local recordings from My Recordings. For data held independently by providers, see <a href="https://privacy.apple.com/">Apple Data and Privacy</a> and <a href="https://myaccount.google.com/data-and-privacy">Google Data and Privacy</a>.</p>
-      <h2>Email support</h2><p>I use your email address and message in Apple’s iCloud Mail to answer you. Under the GDPR, the basis is Article 6(1)(b) for contract inquiries, (c) for legal duties such as handling data rights requests, and (f) for my legitimate interest in answering other questions. I keep correspondence only as long as needed to resolve the issue, meet legal retention duties or handle legal claims.</p>
-      <h2>Processing outside the EEA</h2><p>Depending on the service, providers such as Google Ireland Limited, Google LLC, Apple and GitHub may process data outside the European Economic Area, including in the US. For transfers, an EU adequacy decision may apply, including the EU–US Data Privacy Framework for certified recipients within its scope. Other transfers may rely on EU standard contractual clauses. See the provider links above or email me for information on applicable safeguards and how to obtain a copy.</p>
-      <aside><h2>Right to object</h2><p>If I process data on the basis of legitimate interests, you can object at any time for reasons relating to your particular situation. Email me at <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p></aside>
-    </section>
-
-    <section id="turkce" lang="tr" aria-labelledby="title-tr">
-      <h1 id="title-tr">DrumVoice Gizlilik Politikası</h1>
-      <p>Son güncelleme <time datetime="2026-12-15">15 Aralık 2026</time></p>
-      <p>Ben Sedat Celik. Almanya’da bağımsız olarak DrumVoice’u geliştiriyorum. Burada açıklanan işlemler için veri sorumlusu benim. İletişim adresim <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      <p class="switch"><a href="support.html#turkce">Destek →</a></p>
-      <table><thead><tr><th scope="col">Veri</th><th scope="col">Kim işler?</th><th scope="col">Ne zaman?</th></tr></thead><tbody>
-<tr><td>Ses, içe aktarılan dosyalar ve miksler</td><td>Cihazın</td><td>Kayıt, düzenleme ve oynatma sırasında</td></tr>
-<tr><td>Dışa aktarılan dosyalar</td><td>Seçtiğin hedef</td><td>Kaydederken veya paylaşırken</td></tr>
-<tr><td>Kullanım ve satın alma olayları</td><td>Google Analytics for Firebase</td><td>İzin verirsen</td></tr>
-<tr><td>Reklam tercihleri ve etkileşimleri</td><td>Google UMP ve AdMob</td><td>İzin kontrolünde ve reklam istediğinde</td></tr>
-<tr><td>Pro işlemleri</td><td>Apple ve uygulama</td><td>Ödeme ve erişim kontrolünde</td></tr>
-<tr><td>E-posta adresin ve mesajın</td><td>iCloud Mail üzerinden ben</td><td>Bana yazdığında</td></tr>
-</tbody></table>
-
-      <h2>Kayıtlar, içe ve dışa aktarma</h2>
-      <p>Mikrofon erişimine izin verdiğinde DrumVoice, kayıt başlattığın sırada mikrofonu kullanır. Bu izni iOS Ayarları’ndan değiştirebilirsin. Uygulama, davul parçaları, miksler ve videolar oluşturmak için kaydettiğin veya içe aktardığın sesi cihazında işler. DrumVoice bu dosyaları ve kayıt adlarını cihazda tutar, işlenmek üzere geliştiriciye, Google’a veya Apple’a göndermez.</p>
-      <p>Kaydettiğin çalışmalar sen silene kadar Kayıtlarım’da kalır. DrumVoice, bir sonraki açılışta önceki oturumdan kalan geçici dosyaları temizler. Dışa aktardığın veya paylaştığın bir kopyayı gönderdiğin hizmette, cihazda veya kişiyle iletişime geçerek yönetebilirsin. Kaydedilen uygulama verilerinin yedeklere dahil edilmesi cihazının yedekleme ayarlarına bağlı olabilir.</p>
-
-      <h2>Cihazındaki ayarlar ve ödüller</h2>
-      <p>DrumVoice dil, görünüm, gizlilik tercihleri, teklif grubu ve ödül bilgilerini cihazında saklar. Manuel ritim üretimi ödülü için kayıt kimliğiyle birlikte 30 dakikalık hakkın bitiş zamanı tutulur. Süresi dolan bilgiler, bu haklar tekrar kontrol edildiğinde silinir. Kayıt kimliği sesini veya kayıt adını içermez. Diğer tercihler ve satın alma olayının raporlandığını gösteren bilgiler, uygulamayı ve verilerini silene kadar kalabilir.</p>
-
-      <p>Uygulama, analizi reddetsen de rastgele bir teklif grubu belirler ve cihazında saklar. Bu grup, ödüllü reklam seçeneğinin sunulup sunulmayacağını etkiler. Grubun Analytics ile paylaşılması isteğe bağlıdır.</p>
-      <h2>İsteğe bağlı kullanım analizi</h2>
-      <p>Kullanım istatistiklerini paylaşmayı seçtiğinde DrumVoice, Google Analytics for Firebase aracılığıyla kullanım verilerini toplar. Bu veriler geliştiricinin kullanılan özellikleri anlamasına, tekrarlanan hataları incelemesine ve tekliflerle satın alma sonuçlarını karşılaştırmasına yardımcı olur. Veriler, uygulama kurulumuna ait bir tanımlayıcıyı, oturum ve cihaz bilgilerini, ağ adresinden türetilen yaklaşık konumu, kullanılan özellikleri, paylaşım sonuçlarını, görünüm ve dil seçimlerini, hata kategorilerini, teklif grubunu, ödeme sonuçlarını ve tahmini reklam gelirini içerebilir. Satın alma olayları işlem kimliğini, fiyatı ve para birimini içerebilir. Kayıt içeriği, konuşma metni, kayıt başlıkları ve dosya yolları analiz kapsamı dışındadır.</p>
-      <p>Uygulama Ayarları’ndan kullanım istatistiklerini kapatarak sonraki analiz verilerinin toplanmasını durdurabilirsin. Daha önce gönderilen veriler aşağıdaki saklama uygulamalarına tabidir. <a href="https://firebase.google.com/support/privacy">Google’ın Firebase gizlilik bilgilerini</a> inceleyebilirsin.</p>
-
-      <h2>Ödüllü reklamlar ve reklam gizliliği tercihleri</h2>
-      <p>Ödüllü reklamların sunulduğu durumlarda DrumVoice, geçerli reklam gizliliği seçeneklerini kontrol etmek ve göstermek için Google’ın User Messaging Platform hizmetini kullanır. Reklam izlemeyi seçtiğinde Google AdMob ödüllü reklamı sunar ve ölçer. Google’ın reklam ve izin hizmetleri IP adresini, yaklaşık konumu, cihaz veya uygulama tanımlayıcılarını, izin tercihlerini, reklam etkileşimlerini ve performans ya da çökme verilerini işleyebilir. Seçenek sunulduğunda Uygulama Ayarları’ndaki reklam gizliliği bölümünden tercihlerini inceleyebilir veya değiştirebilirsin. Kullanım istatistikleri ayarı Firebase Analytics için geçerlidir. Google’ın reklam hizmetleri ayrı reklam gizliliği tercihlerine tabidir.</p>
-      <p><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığını</a> ve <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=tr">Google Mobile Ads veri açıklamasını</a> inceleyebilirsin.</p>
-
-      <h2>Pro satın alma ve geri yükleme</h2>
-      <p>App Store ödemelerini Apple işler. DrumVoice, Pro erişimini açmak ve geri yüklemek için Apple’ın doğruladığı işlem bilgilerini kullanır. Apple’ın satın alma verilerini nasıl işlediğini <a href="https://www.apple.com/tr/legal/privacy/">Apple’ın gizlilik politikasından</a> öğrenebilirsin.</p>
-
-      <h2>Veri işlemenin dayanakları</h2>
-      <p>GDPR’nin geçerli olduğu durumlarda uygulama özellikleri ve Pro erişimi için talep ettiğin hizmetin sağlanmasına, isteğe bağlı analiz ve izin gerektiren reklam işlemleri için onayına, hizmet güvenliği ve dolandırıcılığın önlenmesi için meşru menfaatlere dayanılır. Analizi reddedip uygulamayı kullanmaya devam edebilirsin. Sunulan reklamı atlarsan ilgili ödülü alamayabilirsin.</p>
-
-      <h2>Hizmet sağlayıcılar ve yurt dışında işleme</h2>
-      <p>Uygulama, bir reklam izlemeyi seçmeden önce açılışta Google üzerinden reklam izin durumunu kontrol edebilir. Google ve Apple bilgileri ülken dışında işleyebilir. <a href="https://policies.google.com/privacy/frameworks?hl=tr">Google’ın veri aktarımı güvencelerini</a> ve <a href="https://www.apple.com/tr/legal/privacy/">Apple’ın gizlilik politikasını</a> inceleyebilirsin. Bu sayfanın çevrimiçi sürümü GitHub Pages üzerinden sunulur. GitHub güvenlik amacıyla ziyaretçilerin IP adreslerini kaydeder. Ayrıntılar için <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi’ne</a> bakabilirsin.</p>
-
-      <h2>Saklama ve gizlilik talepleri</h2>
-      <p>DrumVoice’un <a href="https://support.google.com/analytics/answer/7667196?hl=tr">Analytics saklama ayarlarında</a> olay verileri için 2 ay, kullanıcı verileri için 14 ay belirlenmiştir. Yeni etkinlik, kullanıcı düzeyindeki süreyi yeniden başlatır. Google süresi dolan verileri aylık olarak siler. Toplu veriler içeren standart raporların çoğu bu sürelerin dışındadır.</p>
-      <p>Google, reklam ve izin bilgilerini reklam sunumu, ölçüm, dolandırıcılığın önlenmesi ve yasal yükümlülükler gibi işleme amaçlarına göre saklar. Ayrıntılar için <a href="https://policies.google.com/technologies/retention?hl=tr">Google’ın saklama politikasını</a> inceleyebilirsin. Apple, App Store işlem kayıtlarını kendi politikasına göre yönetir.</p>
-      <p>Soruların ve taleplerin için <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a> üzerinden yazabilirsin. Bulunduğun yere göre verilerine erişmeyi, verilerin düzeltilmesini, silinmesini, işlenmesinin kısıtlanmasını veya taşınmasını talep edebilir, işlenmesine itiraz edebilir ya da veri koruma kurumuna şikâyette bulunabilirsin. Onayını istediğin zaman geri çekebilirsin. Bu, daha önceki hukuka uygun işlemleri etkilemez. Talebini açıklarken ses kaydı, şifre veya ödeme bilgisi gönderme. İlgili kayıtları bulmak için ek bilgi isteyebilirim. Analiz olaylarını e-posta adresinle eşleştirmek mümkün olmayabilir. Cihazındaki kayıtları Kayıtlarım’dan silebilirsin. Sağlayıcıların bağımsız olarak tuttuğu veriler için <a href="https://privacy.apple.com/">Apple Veri ve Gizlilik</a> ve <a href="https://myaccount.google.com/data-and-privacy">Google Veri ve Gizlilik</a> sayfalarını kullanabilirsin.</p>
-      <h2>E-posta desteği</h2><p>Sana yanıt vermek için e-posta adresini ve mesajını Apple’ın iCloud Mail hizmetinde işlerim. GDPR madde 6(1) uyarınca sözleşme taleplerinde (b), veri haklarına ilişkin başvurular gibi yasal yükümlülüklerde (c), diğer soruları yanıtlamaya yönelik meşru menfaatim için (f) bendine dayanırım. Yazışmaları yalnızca sorunu çözmek, yasal saklama yükümlülüklerini yerine getirmek veya hukuki talepleri ele almak için gerektiği sürece saklarım.</p>
-      <h2>Avrupa Ekonomik Alanı dışına aktarım</h2><p>Hizmete bağlı olarak Google Ireland Limited, Google LLC, Apple ve GitHub gibi sağlayıcılar verileri ABD dahil Avrupa Ekonomik Alanı dışında işleyebilir. Aktarım için AB’nin yeterlilik kararı geçerli olabilir. Buna kapsam dahilindeki sertifikalı alıcılar için AB–ABD Veri Gizliliği Çerçevesi de dahildir. Diğer aktarımlarda AB standart sözleşme maddeleri kullanılabilir. Geçerli güvenceler ve bunların kopyasını edinmek için yukarıdaki sağlayıcı bağlantılarını inceleyebilir veya bana yazabilirsin.</p>
-      <aside><h2>İtiraz hakkı</h2><p>Meşru menfaate dayanarak işlediğim verilere ilişkin olarak kendi özel durumundan kaynaklanan nedenlerle istediğin zaman itiraz edebilirsin. İletişim adresim <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p></aside>
-    </section>
-
-    <section id="deutsch" lang="de" aria-labelledby="title-de">
-      <h1 id="title-de">DrumVoice Datenschutzerklärung</h1>
-      <p>Zuletzt aktualisiert am <time datetime="2026-12-15">15. Dezember 2026</time></p>
-      <p>Ich bin Sedat Celik, unabhängiger App-Entwickler in Deutschland und Verantwortlicher für die hier beschriebene Datenverarbeitung. Du erreichst mich unter <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      <p class="switch"><a href="support.html#deutsch">Hilfe →</a></p>
-      <table><thead><tr><th scope="col">Daten</th><th scope="col">Wer verarbeitet sie?</th><th scope="col">Wann?</th></tr></thead><tbody>
-<tr><td>Stimme, Importe und Mixe</td><td>Dein Gerät</td><td>Bei Aufnahme, Bearbeitung und Wiedergabe</td></tr>
-<tr><td>Exportierte Dateien</td><td>Dein gewähltes Ziel</td><td>Beim Sichern oder Teilen</td></tr>
-<tr><td>Nutzung und Kaufereignisse</td><td>Google Analytics for Firebase</td><td>Mit deiner Einwilligung</td></tr>
-<tr><td>Werbeauswahl und Interaktionen</td><td>Google UMP und AdMob</td><td>Bei der Einwilligungsprüfung und angeforderten Anzeigen</td></tr>
-<tr><td>Pro-Transaktionen</td><td>Apple und die App</td><td>Bei Zahlung und Berechtigungsprüfung</td></tr>
-<tr><td>E-Mail-Adresse und Nachricht</td><td>Ich über iCloud Mail</td><td>Wenn du mir schreibst</td></tr>
-</tbody></table>
-      <h2>Aufnahmen, Import und Export</h2>
-      <p>DrumVoice verwendet das Mikrofon, wenn du eine Aufnahme startest und den Zugriff erlaubt hast. Du kannst diese Berechtigung in den iOS-Einstellungen ändern. Die App verarbeitet aufgenommene und importierte Audiodateien auf deinem Gerät, um Schlagzeugspuren, Mischungen und Videos zu erstellen. Sie übermittelt dafür weder Audiodateien noch Aufnahmenamen an den Entwickler, Google oder Apple.</p>
-      <p>Gespeicherte Projekte bleiben auf deinem Gerät, bis du sie unter „Meine Aufnahmen“ löschst. Beim nächsten Start entfernt die App temporäre Dateien der vorherigen Sitzung. Je nach Geräteeinstellungen können Sicherungskopien App-Daten enthalten. Exportierte oder geteilte Kopien musst du am jeweiligen Speicherort löschen oder den Empfänger darum bitten.</p>
-      <h2>Einstellungen und Belohnungen</h2>
-      <p>Die App speichert Sprache, Darstellung, Datenschutzauswahl, Angebotsgruppe und Belohnungen lokal. Für die manuelle Rhythmuserstellung verknüpft sie eine Aufnahmekennung für 30 Minuten mit einer Ablaufzeit. Die Kennung enthält weder deine Stimme noch den Aufnahmenamen. Abgelaufene Einträge werden bei der nächsten Prüfung entfernt. Andere Einstellungen und Vermerke über gemeldete Kaufereignisse können bis zum Löschen der App und ihrer Daten gespeichert bleiben.</p>
-      <p>Auch ohne Zustimmung zur Analyse ordnet die App dich zufällig einer Angebotsgruppe zu und speichert sie auf deinem Gerät. Davon hängt ab, ob dir Werbung mit Belohnung angeboten werden kann. Die Übermittlung der Gruppe an Analytics ist freiwillig.</p>
-      <h2>Freiwillige Nutzungsanalyse</h2>
-      <p>Wenn du zustimmst, verwendet DrumVoice Google Analytics for Firebase, um die Nutzung von Funktionen zu verstehen, wiederkehrende Fehler zu erkennen und Angebote und Käufe auszuwerten. Hierzu können eine App-Installationskennung, Sitzungs- und Gerätedaten, der aus der IP-Adresse abgeleitete ungefähre Standort, Funktionsaufrufe, Ergebnisse von Freigaben, Darstellungs- und Spracheinstellungen, Fehlerkategorien, Angebotsgruppe, Kaufstatus und geschätzte Werbeeinnahmen verarbeitet werden. Kaufereignisse können Transaktionskennung, Preis und Währung enthalten. Audiodaten, Transkripte, Aufnahmenamen und Dateipfade werden nicht für diese Analyse übermittelt.</p>
-      <p>Du kannst die Erhebung für die Zukunft in den App-Einstellungen deaktivieren. Für bereits übermittelte Daten gelten die unten genannten Fristen. Weitere Informationen findest du beim <a href="https://firebase.google.com/support/privacy?hl=de">Datenschutz von Firebase</a>.</p>
-      <h2>Werbung mit Belohnung</h2>
-      <p>Wenn Werbung verfügbar ist, kann Google über die User Messaging Platform bereits beim App-Start den Einwilligungsstatus prüfen und bei Bedarf Auswahlmöglichkeiten anzeigen. Wenn du eine Anzeige anforderst, liefert Google AdMob sie aus und misst ihre Nutzung. Google kann dabei IP-Adresse, ungefähren Standort, Geräte- oder App-Kennungen, Einwilligungen, Interaktionen sowie Leistungs- und Absturzdaten verarbeiten.</p>
-      <p>Du kannst deine Auswahl unter den Datenschutzoptionen für Werbung in den App-Einstellungen ändern, sofern diese angeboten werden. Die Einstellung zur Nutzungsanalyse ist davon unabhängig. Weitere Einzelheiten findest du in den <a href="https://policies.google.com/technologies/partner-sites?hl=de">Informationen von Google für Partner-Apps</a> und den <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=de">Angaben zu Google Mobile Ads</a>.</p>
-      <h2>Pro-Käufe und Wiederherstellung</h2>
-      <p>Apple wickelt Zahlungen über den App Store ab. DrumVoice prüft von Apple bestätigte Transaktionen, um Pro freizuschalten oder wiederherzustellen. Für die Aufbewahrung der App-Store-Transaktionsdaten ist Apple nach seinen eigenen Datenschutzbestimmungen zuständig.</p>
-      <h2>Rechtsgrundlagen und Dienstleister</h2>
-      <p>Soweit die DSGVO gilt, erfolgt die Verarbeitung für angeforderte Funktionen und Pro-Zugriff zur Vertragserfüllung (Art. 6 Abs. 1 lit. b), für die freiwillige Analyse und einwilligungspflichtige Werbung aufgrund deiner Einwilligung (lit. a) und zur Absicherung des Dienstes und Betrugsprävention aufgrund berechtigter Interessen (lit. f). Die App lässt sich ohne Nutzungsanalyse verwenden. Wenn du eine angebotene Anzeige überspringst, erhältst du möglicherweise die entsprechende Belohnung nicht.</p>
-      <p>Google und Apple können Daten außerhalb deines Landes verarbeiten. Siehe die <a href="https://policies.google.com/privacy/frameworks?hl=de">Hinweise von Google zu internationalen Übermittlungen</a> und die <a href="https://www.apple.com/de/legal/privacy/">Datenschutzerklärung von Apple</a>. Die Onlinefassung dieser Seite wird über GitHub Pages bereitgestellt. GitHub protokolliert IP-Adressen von Besuchern aus Sicherheitsgründen. Siehe die <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
-      <h2>Speicherdauer und deine Rechte</h2>
-      <p>Die <a href="https://support.google.com/analytics/answer/7667196?hl=de">Speicherfristen in Analytics</a> betragen für Ereignisdaten 2 Monate und für Nutzerdaten 14 Monate. Neue Aktivitäten starten nur die Frist für Nutzerdaten erneut. Google löscht abgelaufene Daten monatlich. Die meisten zusammengefassten Standardberichte sind von diesen Fristen ausgenommen.</p>
-      <p>Google speichert Werbe- und Einwilligungsdaten je nach Zweck, insbesondere zur Auslieferung und Messung von Werbung, Betrugsprävention und Erfüllung gesetzlicher Pflichten. Näheres steht in <a href="https://policies.google.com/technologies/retention?hl=de">Googles Informationen zur Aufbewahrung</a>.</p>
-      <p>Du kannst dich unter <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a> melden. Je nach anwendbarem Recht kannst du Auskunft, Berichtigung, Löschung, Einschränkung oder Datenübertragbarkeit verlangen, der Verarbeitung widersprechen und dich bei einer Datenschutzaufsichtsbehörde beschweren. Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen.</p>
-      <p>Beschreibe dein Anliegen bitte ohne Sprachaufnahmen, Passwörter oder Zahlungsdaten. Zur Zuordnung können weitere Angaben erforderlich sein. Analysedaten lassen sich möglicherweise keiner E-Mail-Adresse zuordnen. Für eigenständig von den Anbietern verwaltete Daten gibt es die Portale <a href="https://privacy.apple.com/">Apple Daten und Datenschutz</a> und <a href="https://myaccount.google.com/data-and-privacy">Google Daten und Datenschutz</a>.</p>
-      <h2>Kontakt per E-Mail</h2><p>Ich verarbeite deine E-Mail-Adresse und Nachricht in Apples iCloud Mail, um dir zu antworten. Rechtsgrundlage nach Art. 6 Abs. 1 DSGVO ist lit. b für Vertragsanfragen, lit. c für gesetzliche Pflichten wie die Bearbeitung von Betroffenenanfragen und lit. f für mein berechtigtes Interesse, andere Fragen zu beantworten. Ich speichere die Korrespondenz nur so lange, wie dies zur Klärung, zur Erfüllung gesetzlicher Aufbewahrungspflichten oder für Rechtsansprüche erforderlich ist.</p>
-      <h2>Übermittlungen außerhalb des EWR</h2><p>Je nach Dienst können Anbieter wie Google Ireland Limited, Google LLC, Apple und GitHub Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, auch in den USA. Es kann ein Angemessenheitsbeschluss der EU gelten, etwa das EU–US Data Privacy Framework für zertifizierte Empfänger in dessen Anwendungsbereich. Bei anderen Übermittlungen können EU-Standardvertragsklauseln zum Einsatz kommen. Informationen zu den jeweiligen Garantien und zum Erhalt einer Kopie findest du über die Anbieterlinks oben oder auf Anfrage bei mir.</p>
-      <aside><h2>Widerspruchsrecht</h2><p>Bei einer Verarbeitung aufgrund berechtigter Interessen kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen. Schreibe mir an <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p></aside>
-    </section>
-
-    <section id="espanol" lang="es" aria-labelledby="title-es">
-      <h1 id="title-es">Política de privacidad de DrumVoice</h1>
-      <p>Última actualización <time datetime="2026-12-15">15 de diciembre de 2026</time></p>
-      <p>Soy Sedat Celik, desarrollador independiente en Alemania y responsable del tratamiento descrito aquí. Puedes escribirme a <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      <p class="switch"><a href="support.html#espanol">Soporte →</a></p>
-      <table><thead><tr><th scope="col">Datos</th><th scope="col">¿Quién los trata?</th><th scope="col">¿Cuándo?</th></tr></thead><tbody>
-        <tr><td>Voz, archivos importados y mezclas</td><td>Tu dispositivo</td><td>Al grabar, editar o reproducir</td></tr>
-        <tr><td>Archivos exportados</td><td>El destino que elijas</td><td>Al guardar o compartir</td></tr>
-        <tr><td>Eventos de uso y compra</td><td>Google Analytics for Firebase</td><td>Si das tu consentimiento</td></tr>
-        <tr><td>Preferencias e interacciones publicitarias</td><td>Google UMP y AdMob</td><td>Al consultar el consentimiento o solicitar anuncios</td></tr>
-        <tr><td>Transacciones Pro</td><td>Apple y la app</td><td>Al pagar o comprobar el acceso</td></tr>
-        <tr><td>Correo y mensaje</td><td>Yo, a través de iCloud Mail</td><td>Cuando me escribes</td></tr>
-      </tbody></table>
-      <h2>Grabaciones, importación y exportación</h2>
-      <p>DrumVoice usa el micrófono cuando inicias una grabación y has autorizado el acceso. Puedes cambiar el permiso en Ajustes de iOS. La app procesa el audio grabado e importado en tu dispositivo para crear pistas de batería, mezclas y vídeos. Conserva allí los archivos y los nombres de las grabaciones sin enviármelos a mí, a Google ni a Apple para su procesamiento.</p>
-      <p>Los trabajos guardados permanecen en Mis grabaciones hasta que los eliminas. Al volver a abrirse, la app elimina los archivos temporales de sesiones anteriores. Gestiona las copias exportadas o compartidas en el destino elegido. Las copias de seguridad pueden incluir datos de la app según la configuración del dispositivo.</p>
-      <h2>Preferencias y recompensas locales</h2>
-      <p>La app guarda en tu dispositivo el idioma, la apariencia, las opciones de privacidad, el grupo de ofertas y las recompensas. Para generar ritmos manualmente, la recompensa vincula un identificador de grabación con un plazo de 30 minutos. No incluye tu voz ni el título. Las entradas caducadas se eliminan en la siguiente consulta. Otras preferencias y marcas de compras ya registradas pueden conservarse hasta que elimines la app y sus datos.</p>
-      <p>Aunque rechaces el análisis, la app asigna y guarda localmente un grupo de ofertas al azar. Este determina si se te pueden ofrecer anuncios con recompensa. Compartir el grupo con Analytics es opcional.</p>
-      <h2>Análisis de uso opcional</h2>
-      <p>Si aceptas compartir estadísticas, uso Google Analytics for Firebase para conocer el uso de las funciones, investigar errores recurrentes y comparar ofertas y resultados de compras. Los datos pueden incluir un identificador de instalación, información de sesión y dispositivo, ubicación aproximada derivada de la IP, funciones utilizadas, resultados al compartir, temas e idioma, categorías de errores, grupo de ofertas, resultados de pago e ingresos publicitarios estimados. Las compras pueden incluir identificador de transacción, precio y moneda. Se excluyen audio, transcripciones, títulos y rutas de archivos.</p>
-      <p>Desactiva las estadísticas en los ajustes de la app para detener la recogida futura. Los datos enviados se conservan según los plazos indicados abajo. <a href="https://firebase.google.com/support/privacy?hl=es">Privacidad de Firebase</a>.</p>
-      <h2>Anuncios con recompensa y privacidad</h2>
-      <p>Cuando hay anuncios con recompensa, DrumVoice usa Google User Messaging Platform para consultar y mostrar las opciones de consentimiento. Google AdMob sirve y mide los anuncios que solicitas. Estos servicios pueden tratar la IP, ubicación aproximada, identificadores de dispositivo o app, preferencias, interacciones y diagnósticos de rendimiento y fallos. Puedes revisar las opciones de privacidad publicitaria en los ajustes de la app cuando estén disponibles. Son independientes del ajuste de Firebase Analytics.</p>
-      <p>Consulta <a href="https://policies.google.com/technologies/partner-sites?hl=es">cómo usa Google los datos</a> y <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=es">la información de Google Mobile Ads</a>.</p>
-      <h2>Compras y restauración de Pro</h2>
-      <p>Apple procesa los pagos en el App Store. DrumVoice consulta las transacciones verificadas por Apple para activar o restaurar Pro. <a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a>.</p>
-      <h2>Bases jurídicas</h2>
-      <p>Cuando se aplica el RGPD, las bases son la ejecución del contrato para las funciones solicitadas y Pro, el consentimiento para el análisis opcional y la publicidad que lo requiera y el interés legítimo en proteger el servicio y prevenir fraudes. Puedes usar la app sin análisis. Si omites un anuncio, podrías perder la recompensa correspondiente.</p>
-      <h2>Proveedores y tratamiento internacional</h2>
-      <p>La app puede consultar el consentimiento publicitario de Google al iniciarse, antes de que solicites un anuncio. Google y Apple pueden tratar datos fuera de tu país. Consulta <a href="https://policies.google.com/privacy/frameworks?hl=es">las garantías de Google</a> y <a href="https://www.apple.com/legal/privacy/">la política de Apple</a>. GitHub Pages aloja estas páginas y registra las IP de visitantes por seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacidad de GitHub</a>.</p>
-      <h2>Conservación y derechos</h2>
-      <p>Los <a href="https://support.google.com/analytics/answer/7667196?hl=es">plazos de Analytics</a> son 2 meses para eventos y 14 meses para usuarios. La actividad reinicia el plazo de usuario. Google elimina mensualmente los datos caducados. La mayoría de informes estándar agregados quedan fuera de estos límites.</p>
-      <p>Google conserva datos publicitarios y de consentimiento según su finalidad, incluida la difusión, medición, prevención del fraude y obligaciones legales. <a href="https://policies.google.com/technologies/retention?hl=es">Conservación de datos de Google</a>. Apple gestiona los registros del App Store según su política.</p>
-      <p>Escribe a <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a> para ejercer los derechos aplicables de acceso, rectificación, supresión, limitación, portabilidad u oposición. Puedes reclamar ante una autoridad de protección de datos y retirar tu consentimiento en cualquier momento sin afectar a la licitud del tratamiento anterior. No adjuntes grabaciones, contraseñas ni datos de pago. Podría necesitar más información para identificar los datos. Los eventos de Analytics pueden ser difíciles de asociar a un correo. Elimina las grabaciones locales en Mis grabaciones. Para datos gestionados de forma independiente, consulta <a href="https://privacy.apple.com/">Apple</a> y <a href="https://myaccount.google.com/data-and-privacy?hl=es">Google</a>.</p>
-      <h2>Soporte por correo</h2>
-      <p>Uso tu dirección y mensaje en iCloud Mail de Apple para responderte. El artículo 6.1 del RGPD permite el tratamiento por consultas contractuales (b), obligaciones legales como atender tus derechos (c) o interés legítimo en responder otras preguntas (f). Conservo los mensajes solo mientras sea necesario para resolver la consulta, cumplir obligaciones de conservación o gestionar reclamaciones legales.</p>
-      <h2>Transferencias fuera del EEE</h2>
-      <p>Según el servicio, Google Ireland Limited, Google LLC, Apple y GitHub pueden tratar datos fuera del Espacio Económico Europeo, incluidos los EE. UU. Puede aplicarse una decisión de adecuación de la UE, incluido el Marco de Privacidad de Datos UE–EE. UU. para destinatarios certificados cubiertos. Otras transferencias pueden basarse en cláusulas contractuales tipo de la UE. Consulta los enlaces anteriores o escríbeme para conocer las garantías aplicables y cómo obtener una copia.</p>
-      <aside>
-      <h2>Derecho de oposición</h2>
-      <p>Si trato datos por interés legítimo, puedes oponerte en cualquier momento por motivos relacionados con tu situación particular. Escríbeme a <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      </aside>
-    </section>
-
-    <section id="francais" lang="fr" aria-labelledby="title-fr">
-      <h1 id="title-fr">Politique de confidentialité de DrumVoice</h1>
-      <p>Mise à jour le <time datetime="2026-12-15">15 décembre 2026</time></p>
-      <p>Je suis Sedat Celik, développeur indépendant en Allemagne et responsable des traitements décrits ici. Vous pouvez me joindre à <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      <p class="switch"><a href="support.html#francais">Assistance →</a></p>
-      <table><thead><tr><th scope="col">Données</th><th scope="col">Qui les traite ?</th><th scope="col">Quand ?</th></tr></thead><tbody>
-        <tr><td>Voix, imports et mixages</td><td>Votre appareil</td><td>Enregistrement, montage et lecture</td></tr>
-        <tr><td>Fichiers exportés</td><td>Destination choisie</td><td>Enregistrement ou partage</td></tr>
-        <tr><td>Événements d’utilisation et d’achat</td><td>Google Analytics for Firebase</td><td>Avec votre accord</td></tr>
-        <tr><td>Choix et interactions publicitaires</td><td>Google UMP et AdMob</td><td>Vérification du consentement et publicités demandées</td></tr>
-        <tr><td>Transactions Pro</td><td>Apple et l’app</td><td>Paiement et vérification des droits</td></tr>
-        <tr><td>Adresse e-mail et message</td><td>Moi, via Mail iCloud</td><td>Quand vous m’écrivez</td></tr>
-      </tbody></table>
-      <h2>Enregistrements, importation et exportation</h2>
-      <p>DrumVoice utilise le micro lorsque vous lancez un enregistrement après avoir autorisé son accès. Vous pouvez modifier cette autorisation dans Réglages sur iOS. L’app traite les sons enregistrés et importés sur votre appareil pour créer des pistes de batterie, des mixages et des vidéos. Les fichiers et les titres restent sur l’appareil. L’app ne les envoie ni à moi, ni à Google, ni à Apple pour traitement.</p>
-      <p>Vos créations restent dans Mes enregistrements jusqu’à leur suppression. L’app efface les fichiers temporaires résiduels à la prochaine ouverture. Gérez les copies exportées ou partagées auprès du destinataire choisi. Selon vos réglages, les sauvegardes peuvent inclure les données de l’app.</p>
-      <h2>Réglages et récompenses sur l’appareil</h2>
-      <p>L’app conserve localement la langue, l’apparence, les choix de confidentialité, le groupe d’offres et les récompenses. Pour la création manuelle de rythmes, une récompense associe un identifiant d’enregistrement à une durée de 30 minutes. Il ne contient ni voix ni titre. Les entrées expirées sont effacées à la vérification suivante. Les autres préférences et marqueurs de suivi des achats peuvent subsister jusqu’à la suppression de l’app et de ses données.</p>
-      <p>Même si vous refusez l’analyse, l’app attribue au hasard un groupe d’offres enregistré sur votre appareil. Il détermine si des publicités avec récompense peuvent vous être proposées. Le partage du groupe avec Analytics reste facultatif.</p>
-      <h2>Analyse facultative de l’utilisation</h2>
-      <p>Avec votre accord, Google Analytics for Firebase m’aide à comprendre l’utilisation des fonctions, à étudier les erreurs récurrentes et à comparer les offres et les résultats des achats. Les données peuvent comprendre un identifiant d’installation, des informations sur la session et l’appareil, la localisation approximative déduite de l’adresse IP, les fonctions utilisées, les résultats des partages, les thèmes, la langue, les catégories d’erreurs, le groupe d’offres, les résultats des paiements et les revenus publicitaires estimés. Les achats peuvent inclure l’identifiant de transaction, le prix et la devise. Les sons, transcriptions, titres et chemins de fichiers sont exclus.</p>
-      <p>Désactivez les statistiques dans les réglages de l’app pour arrêter la collecte future. Les durées ci-dessous s’appliquent aux données déjà envoyées. <a href="https://firebase.google.com/support/privacy?hl=fr">Confidentialité de Firebase</a>.</p>
-      <h2>Publicités avec récompense et confidentialité</h2>
-      <p>Lorsque ces publicités sont disponibles, DrumVoice utilise Google User Messaging Platform pour vérifier et afficher vos choix. Google AdMob diffuse et mesure les publicités demandées. Ces services peuvent traiter l’adresse IP, la localisation approximative, les identifiants de l’appareil ou de l’app, vos choix, les interactions publicitaires et les diagnostics de performance et de plantage. Modifiez vos choix publicitaires dans les réglages de l’app lorsque cette option apparaît. Ils sont indépendants du réglage Firebase Analytics.</p>
-      <p>Consultez <a href="https://policies.google.com/technologies/partner-sites?hl=fr">l’utilisation des données par Google</a> et <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=fr">les informations de Google Mobile Ads</a>.</p>
-      <h2>Achat et restauration de Pro</h2>
-      <p>Apple traite les paiements sur l’App Store. DrumVoice consulte les transactions vérifiées par Apple pour activer ou rétablir Pro. <a href="https://www.apple.com/legal/privacy/">Confidentialité chez Apple</a>.</p>
-      <h2>Bases juridiques</h2>
-      <p>Lorsque le RGPD s’applique, les traitements reposent sur l’exécution du contrat pour les fonctions demandées et Pro, le consentement pour l’analyse facultative et les traitements publicitaires qui l’exigent, et l’intérêt légitime à sécuriser le service et prévenir la fraude. Vous pouvez utiliser l’app sans analyse. Si vous ignorez une publicité, vous risquez de perdre la récompense associée.</p>
-      <h2>Prestataires et traitements internationaux</h2>
-      <p>L’app peut vérifier votre consentement publicitaire auprès de Google au démarrage avant toute demande de publicité. Google et Apple peuvent traiter des données hors de votre pays. Consultez <a href="https://policies.google.com/privacy/frameworks?hl=fr">les garanties de Google</a> et <a href="https://www.apple.com/legal/privacy/">la politique d’Apple</a>. GitHub Pages héberge ces pages et journalise les adresses IP des visiteurs pour la sécurité. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Confidentialité de GitHub</a>.</p>
-      <h2>Conservation et droits</h2>
-      <p>Les <a href="https://support.google.com/analytics/answer/7667196?hl=fr">durées de conservation dans Analytics</a> sont de 2 mois pour les événements et 14 mois pour les utilisateurs. Toute nouvelle activité relance le délai utilisateur. Google supprime les données expirées chaque mois. La plupart des rapports standards agrégés échappent à ces limites.</p>
-      <p>Google conserve les données publicitaires et de consentement selon leur finalité, notamment diffusion, mesure, lutte contre la fraude et obligations légales. <a href="https://policies.google.com/technologies/retention?hl=fr">Conservation chez Google</a>. Apple gère les transactions App Store selon sa politique.</p>
-      <p>Écrivez à <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a> pour exercer, selon le droit applicable, vos droits d’accès, de rectification, d’effacement, de limitation, de portabilité ou d’opposition. Vous pouvez saisir une autorité de protection des données et retirer votre consentement à tout moment sans affecter la licéité des traitements passés. Ne joignez ni enregistrements, ni mots de passe, ni données de paiement. Des renseignements supplémentaires peuvent être nécessaires. Il peut être difficile de relier des événements Analytics à un e-mail. Supprimez vos fichiers locaux dans Mes enregistrements. Pour les données gérées indépendamment, consultez <a href="https://privacy.apple.com/">Apple</a> et <a href="https://myaccount.google.com/data-and-privacy?hl=fr">Google</a>.</p>
-      <h2>Assistance par e-mail</h2>
-      <p>Je traite votre adresse et votre message dans Mail iCloud d’Apple pour vous répondre. L’article 6, paragraphe 1 du RGPD s’applique aux demandes contractuelles (b), aux obligations légales telles que l’exercice de vos droits (c) et à mon intérêt légitime à répondre aux autres questions (f). Je garde les échanges uniquement le temps de résoudre la demande, de respecter les obligations de conservation ou de gérer des litiges.</p>
-      <h2>Transferts hors EEE</h2>
-      <p>Selon le service, Google Ireland Limited, Google LLC, Apple et GitHub peuvent traiter des données hors de l’Espace économique européen, notamment aux États-Unis. Une décision d’adéquation de l’UE peut s’appliquer, y compris le cadre UE–États-Unis de protection des données pour les destinataires certifiés concernés. D’autres transferts peuvent reposer sur les clauses contractuelles types de l’UE. Consultez les liens ci-dessus ou écrivez-moi pour connaître les garanties applicables et savoir comment en obtenir une copie.</p>
-      <aside>
-      <h2>Droit d’opposition</h2>
-      <p>Lorsque je traite des données sur la base de l’intérêt légitime, vous pouvez vous y opposer à tout moment pour des raisons tenant à votre situation particulière. Écrivez-moi à <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      </aside>
-    </section>
-
-    <section id="italiano" lang="it" aria-labelledby="title-it">
-      <h1 id="title-it">Informativa sulla privacy di DrumVoice</h1>
-      <p>Ultimo aggiornamento <time datetime="2026-12-15">15 dicembre 2026</time></p>
-      <p>Sono Sedat Celik, sviluppatore indipendente in Germania e titolare del trattamento descritto qui. Puoi contattarmi all’indirizzo <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      <p class="switch"><a href="support.html#italiano">Assistenza →</a></p>
-      <table><thead><tr><th scope="col">Dati</th><th scope="col">Chi li tratta?</th><th scope="col">Quando?</th></tr></thead><tbody>
-        <tr><td>Voce, file importati e mix</td><td>Il tuo dispositivo</td><td>Registrazione, modifica e riproduzione</td></tr>
-        <tr><td>File esportati</td><td>Destinazione scelta</td><td>Salvataggio o condivisione</td></tr>
-        <tr><td>Eventi di utilizzo e acquisto</td><td>Google Analytics for Firebase</td><td>Con il tuo consenso</td></tr>
-        <tr><td>Preferenze e interazioni pubblicitarie</td><td>Google UMP e AdMob</td><td>Verifica del consenso e annunci richiesti</td></tr>
-        <tr><td>Transazioni Pro</td><td>Apple e l’app</td><td>Pagamento e verifica dell’accesso</td></tr>
-        <tr><td>Indirizzo email e messaggio</td><td>Io tramite Mail di iCloud</td><td>Quando mi scrivi</td></tr>
-      </tbody></table>
-      <h2>Registrazioni, importazione ed esportazione</h2>
-      <p>DrumVoice usa il microfono quando avvii una registrazione dopo aver autorizzato l’accesso. Puoi modificare il permesso nelle Impostazioni di iOS. L’app elabora l’audio registrato e importato sul dispositivo per creare tracce di batteria, mix e video. Conserva file e titoli sul dispositivo senza inviarli a me, a Google o ad Apple per l’elaborazione.</p>
-      <p>I lavori salvati restano in Le mie registrazioni finché non li elimini. Alla riapertura l’app rimuove i file temporanei residui. Gestisci le copie esportate o condivise presso la destinazione scelta. I backup possono includere i dati dell’app in base alle impostazioni del dispositivo.</p>
-      <h2>Preferenze e premi sul dispositivo</h2>
-      <p>L’app salva localmente lingua, aspetto, scelte sulla privacy, gruppo di offerte e premi. Per la generazione manuale del ritmo, il premio associa un identificativo della registrazione a una scadenza di 30 minuti. L’identificativo non contiene voce o titolo. Le voci scadute vengono rimosse al controllo successivo. Altre preferenze e indicatori degli acquisti già segnalati possono restare fino alla rimozione dell’app e dei dati.</p>
-      <p>Anche se rifiuti l’analisi, l’app assegna casualmente un gruppo di offerte e lo salva sul dispositivo. Il gruppo determina se possono esserti proposti annunci con premio. La condivisione del gruppo con Analytics è facoltativa.</p>
-      <h2>Analisi facoltativa dell’utilizzo</h2>
-      <p>Con il tuo consenso uso Google Analytics for Firebase per capire quali funzioni usi, esaminare errori ricorrenti e confrontare offerte ed esiti degli acquisti. I dati possono includere identificativo di installazione, informazioni su sessione e dispositivo, posizione approssimativa ricavata dall’IP, funzioni usate, esiti delle condivisioni, temi, lingua, categorie di errori, gruppo di offerte, esiti dei pagamenti e ricavi pubblicitari stimati. Gli acquisti possono includere identificativo della transazione, prezzo e valuta. Sono esclusi audio, trascrizioni, titoli e percorsi dei file.</p>
-      <p>Disattiva le statistiche nelle impostazioni dell’app per interrompere la raccolta futura. Ai dati già inviati si applicano i termini indicati sotto. <a href="https://firebase.google.com/support/privacy?hl=it">Privacy di Firebase</a>.</p>
-      <h2>Annunci con premio e privacy</h2>
-      <p>Dove sono disponibili gli annunci con premio, DrumVoice usa Google User Messaging Platform per verificare e presentare le opzioni di consenso. Google AdMob pubblica e misura gli annunci richiesti. Questi servizi possono trattare indirizzo IP, posizione approssimativa, identificativi del dispositivo o dell’app, preferenze, interazioni e diagnostica su prestazioni e arresti anomali. Puoi modificare le preferenze pubblicitarie nelle impostazioni dell’app quando disponibili. Sono indipendenti dall’impostazione di Firebase Analytics.</p>
-      <p>Consulta <a href="https://policies.google.com/technologies/partner-sites?hl=it">come Google usa i dati</a> e <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=it">le informazioni di Google Mobile Ads</a>.</p>
-      <h2>Acquisto e ripristino di Pro</h2>
-      <p>Apple gestisce i pagamenti sull’App Store. DrumVoice consulta le transazioni verificate da Apple per attivare o ripristinare Pro. <a href="https://www.apple.com/legal/privacy/">Privacy di Apple</a>.</p>
-      <h2>Basi giuridiche</h2>
-      <p>Quando si applica il GDPR, le basi sono l’esecuzione del contratto per le funzioni richieste e Pro, il consenso per l’analisi facoltativa e i trattamenti pubblicitari che lo richiedono e il legittimo interesse a proteggere il servizio e prevenire frodi. Puoi usare l’app senza analisi. Se salti un annuncio potresti perdere il relativo premio.</p>
-      <h2>Fornitori e trattamento internazionale</h2>
-      <p>L’app può verificare il consenso pubblicitario con Google all’avvio, prima che tu richieda un annuncio. Google e Apple possono trattare dati fuori dal tuo paese. Consulta <a href="https://policies.google.com/privacy/frameworks?hl=it">le garanzie di Google</a> e <a href="https://www.apple.com/legal/privacy/">la politica di Apple</a>. GitHub Pages ospita queste pagine e registra gli indirizzi IP dei visitatori per sicurezza. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy di GitHub</a>.</p>
-      <h2>Conservazione e diritti</h2>
-      <p>I <a href="https://support.google.com/analytics/answer/7667196?hl=it">periodi di conservazione di Analytics</a> sono 2 mesi per gli eventi e 14 mesi per gli utenti. Una nuova attività riavvia il periodo relativo all’utente. Google elimina mensilmente i dati scaduti. La maggior parte dei rapporti standard aggregati è esclusa da questi limiti.</p>
-      <p>Google conserva i dati pubblicitari e di consenso in base alle finalità, tra cui pubblicazione degli annunci, misurazione, prevenzione delle frodi e obblighi legali. <a href="https://policies.google.com/technologies/retention?hl=it">Conservazione dei dati di Google</a>. Apple gestisce le transazioni dell’App Store secondo la propria politica.</p>
-      <p>Scrivi a <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a> per esercitare, ove applicabili, i diritti di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Puoi presentare reclamo a un’autorità di controllo e revocare il consenso in ogni momento senza pregiudicare la liceità del trattamento precedente. Non allegare registrazioni, password o dati di pagamento. Potrei aver bisogno di altre informazioni. Può essere difficile associare gli eventi di Analytics a un’email. Elimina i file locali da Le mie registrazioni. Per i dati gestiti autonomamente consulta <a href="https://privacy.apple.com/">Apple</a> e <a href="https://myaccount.google.com/data-and-privacy?hl=it">Google</a>.</p>
-      <h2>Assistenza via email</h2>
-      <p>Uso il tuo indirizzo e il messaggio in Mail di iCloud di Apple per risponderti. L’art. 6, par. 1 GDPR riguarda le richieste contrattuali (b), gli obblighi legali come rispondere alle richieste sui diritti (c) e il mio legittimo interesse a rispondere ad altre domande (f). Conservo i messaggi solo per il tempo necessario a risolvere la richiesta, rispettare gli obblighi di conservazione o gestire controversie legali.</p>
-      <h2>Trasferimenti fuori dal SEE</h2>
-      <p>Secondo il servizio, Google Ireland Limited, Google LLC, Apple e GitHub possono trattare dati fuori dallo Spazio economico europeo, anche negli Stati Uniti. Può applicarsi una decisione di adeguatezza dell’UE, incluso il quadro UE–USA per la protezione dei dati per i destinatari certificati coperti. Altri trasferimenti possono basarsi sulle clausole contrattuali tipo dell’UE. Consulta i link sopra o scrivimi per informazioni sulle garanzie applicabili e su come ottenerne una copia.</p>
-      <aside>
-      <h2>Diritto di opposizione</h2>
-      <p>Se tratto dati per legittimo interesse, puoi opporti in qualsiasi momento per motivi legati alla tua situazione particolare. Scrivimi a <a href="mailto:drumvoice.support@icloud.com">drumvoice.support@icloud.com</a>.</p>
-      </aside>
-    </section>
-  </main>
-  <script>
-    const sections = [...document.querySelectorAll('main > section')];
-    const menu = document.querySelector('nav');
-    const links = [...menu.querySelectorAll('a')];
-
-    function selectLanguage() {
-      const requested = location.hash.slice(1).toLowerCase();
-      const preferences = navigator.languages?.length ? navigator.languages : [navigator.language];
-      const selected = sections.find(s => s.id === requested || s.lang === requested)
-        || preferences.map(tag => sections.find(s => s.lang === tag.toLowerCase().split('-')[0])).find(Boolean)
-        || sections[0];
-
-      document.documentElement.lang = selected.lang;
-      document.title = selected.querySelector('h1').textContent;
-      for (const section of sections) section.hidden = section !== selected;
-      for (const link of links) {
-        if (link.hreflang === selected.lang) {
-          link.setAttribute('aria-current', 'true');
-          menu.setAttribute('aria-label', link.dataset.label);
-        } else link.removeAttribute('aria-current');
-      }
-    }
-
-    selectLanguage();
-    window.addEventListener('hashchange', () => {
-      selectLanguage();
-      window.scrollTo(0, 0);
-    });
-  </script>
+  <select aria-label="Language"><option>English</option></select>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <span class="status" data-t="6">Coming to iPhone</span>
+      <h1><span data-t="7">Your voice.</span> <em data-t="8">Your beat.</em></h1>
+      <p data-t="9">Say a line. DrumVoice turns your pauses, accents and energy into a drum track on your iPhone.</p>
+      <a class="cta" href="#demo"><span aria-hidden="true">▶</span> <span data-t="10">Hear the demo</span></a>
+    </div>
+    <div class="stage">
+      <div class="bars" aria-hidden="true"></div>
+      <img id="phone" width="642" height="1400" alt="iPhone app preview">
+    </div>
+  </section>
+  <section id="demo">
+    <h2 data-t="11">One voice, five beats</h2>
+    <p data-t="12">Choose a style to hear the same English phrase with a different groove.</p>
+    <div id="styles"></div>
+    <div class="deck">
+      <button id="play" aria-label="Play">▶</button>
+      <div class="wave" aria-hidden="true"></div>
+      <output>0:00</output>
+    </div>
+    <audio preload="metadata" src="voice.m4a"></audio>
+    <div role="alert"></div>
+    <noscript><audio controls src="voice.m4a"></audio><audio controls src="metal.m4a"></audio></noscript>
+  </section>
+  <section id="steps">
+    <h2 data-t="16">From a phrase to a track</h2>
+    <div class="grid">
+      <article><b>01</b><h3 data-t="17">Record</h3><p data-t="18"></p></article>
+      <article><b>02</b><h3 data-t="19">Shape the beat</h3><p data-t="20"></p></article>
+      <article><b>03</b><h3 data-t="21">Share</h3><p data-t="22"></p></article>
+    </div>
+  </section>
+  <section class="local">
+    <h2 data-t="23">Your sound stays yours.</h2>
+    <p data-t="24">Audio is processed on your iPhone. No sign-in required. You decide what to share.</p>
+    <a href="privacy.html"><span data-t="25">Read the privacy policy</span> ↗</a>
+    <a href="support.html"><span data-t="26">Get help</span> ↗</a>
+  </section>
+</main>
+<footer>© Sedat Celik · DrumVoice <a href="privacy.html" data-t="4">Privacy</a><a href="support.html" data-t="5">Support</a></footer>
 </body>
 </html>
