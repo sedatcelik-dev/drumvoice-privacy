@@ -36,7 +36,8 @@ const translations = [
       "Comic",
       "Dance",
       "Cinematic"
-    ]
+    ],
+    "Legal notice"
   ],
   [
     "tr",
@@ -75,7 +76,8 @@ const translations = [
       "Komik",
       "Dans",
       "Sinematik"
-    ]
+    ],
+    "Yasal bilgiler"
   ],
   [
     "de",
@@ -114,7 +116,8 @@ const translations = [
       "Komisch",
       "Dance",
       "Filmisch"
-    ]
+    ],
+    "Impressum"
   ],
   [
     "es",
@@ -153,7 +156,8 @@ const translations = [
       "Cómico",
       "Dance",
       "Cinematográfico"
-    ]
+    ],
+    "Aviso legal"
   ],
   [
     "fr",
@@ -192,7 +196,8 @@ const translations = [
       "Comique",
       "Dance",
       "Cinématique"
-    ]
+    ],
+    "Mentions légales"
   ],
   [
     "it",
@@ -231,7 +236,8 @@ const translations = [
       "Comico",
       "Dance",
       "Cinematografico"
-    ]
+    ],
+    "Note legali"
   ]
 ];
 const waveform = [68, 73, 73, 68, 64, 54, 46, 26, 11, 7, 7, 7, 7, 28, 83, 81, 76, 39, 74, 71, 50, 69, 68, 62, 20, 37, 51, 81, 82, 69, 38, 56, 77, 63, 21, 27, 79, 79, 75, 67, 57, 51, 37, 10, 6, 6, 6, 6, 6, 79, 90, 89, 74, 70, 60, 53, 43, 33, 27, 21, 19, 19, 18, 77, 78, 91, 78, 62, 74, 69, 63, 68, 64, 73, 73, 67, 69, 79, 74, 38, 53, 79, 96, 59, 40, 87, 94, 81, 67, 60, 75, 51, 81, 58, 47, 41, 33, 23, 18, 13, 9, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6];
